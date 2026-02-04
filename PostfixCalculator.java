@@ -1,4 +1,4 @@
-public class PostfixCalculator implements IPostfixCalculator {
+public class PostfixCalculator {
 
     private final IStack<Integer> stack;
 
@@ -6,7 +6,6 @@ public class PostfixCalculator implements IPostfixCalculator {
         this.stack = stack;
     }
 
-    @Override
     public int evaluate(String expression) {
         stack.clear();
         String[] tokens = expression.trim().split("\\s+");

@@ -5,7 +5,7 @@ import java.io.IOException;
 public class Main {
     public static void main(String[] args) {
         IStack<Integer> stack = new StackVector<>();
-        IPostfixCalculator calc = new PostfixCalculator(stack);
+        PostfixCalculator calc = new PostfixCalculator(stack);
 
         try (BufferedReader br = new BufferedReader(new FileReader("datos.txt"))) {
             String line;
